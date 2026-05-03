@@ -1,0 +1,6 @@
+{
+  "name": "Central de Agentes IA",
+  "description": "Interface avançada para configuração de agentes de IA, incluindo engenharia de prompt por blocos, diretrizes de comportamento e fluxos conversacionais estruturados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
